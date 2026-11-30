@@ -1,9 +1,10 @@
 """Główne rundy ceł wchodzących w życie (Milestone 2): świece 5-min, oś zdarzeń i istotność per runda.
 
 A = tweet z zapowiedzią (dokładny czas), B = wejście cła w życie (00:01 ET dla USA, 00:00 czasu Pekinu dla Chin).
-Gdy rynek jest zamknięty w chwili B, liczymy od pierwszej świecy po B. Istotność jednej rundy: |zwrot| po A/B
-na tle k chwil placebo z tego samego dnia tygodnia i godziny NY (HorizonTools.matched_placebo),
-p empiryczne = (1 + #{|placebo| >= |zdarzenie|}) / (k + 1), korekta BH w obrębie rundy (A/B x instrumenty x horyzonty).
+Istotność jednej rundy: |zwrot| po A/B na tle chwil kontrolnych, p empiryczne = (1 + #{|tło| >= |zdarzenie|}) / (n + 1),
+korekta BH w obrębie rundy (A/B x instrumenty x horyzonty). Rynek otwarty: zwrot od pierwszej świecy, tło = k chwil
+z tego samego dnia tygodnia i godziny NY (HorizonTools.matched_placebo). Rynek zamknięty: zwrot od ostatniej ceny
+przed zdarzeniem do otwarcia + h, tło = inne przerwy tego samego typu (closed_gap).
 ★ = q < 0,05 po BH, ° = p < 0,05 bez korekty.
 """
 from __future__ import annotations
@@ -19,6 +20,7 @@ from plotly.subplots import make_subplots
 from cleaning_data.base import Config
 from cleaning_data.dukascopy_src import DukascopyFetcher
 from cleaning_data.horizons import HorizonTools
+from . import closed_gap as cg
 from .events import NY
 from .loaders import tag_of
 from .merge import fdr_bh
@@ -109,20 +111,39 @@ def _first_open(t: pd.Timestamp, price: pd.Series, wait="3D"):
     return price.index[i] if i < len(price) and price.index[i] - t <= pd.Timedelta(wait) else pd.NaT
 
 
-def round_significance(rounds: pd.DataFrame, events: pd.DataFrame, prices: dict, bounds, k: int = 1000,
+def round_significance(rounds: pd.DataFrame, events: pd.DataFrame, markets: dict, bounds, k: int = 1000,
                        seed: int = 0) -> pd.DataFrame:
-    """Wiersz = runda x moment (A/B) x instrument x horyzont: |zwrot|, średnia |placebo|, nadwyżka [pb], p, q."""
+    """Wiersz = runda x moment (A/B) x instrument x horyzont: zwrot, średnia |tła|, nadwyżka [pb], p, q.
+    markets: etykieta -> DataFrame z mid_open i mid_close (CleanLoader.market).
+    Rynek otwarty: zwrot od pierwszej świecy po zdarzeniu, tło = matched_placebo (ta sama pora tygodnia).
+    Rynek zamknięty (weekend, noc, przerwa): zwrot od ostatniej ceny przed zdarzeniem do otwarcia + h, tło = inne
+    przerwy tego samego typu w okresie badania, bez tweetów o cłach i bez kotwic rund (closed_gap)."""
     ev_t = events.set_index("event_id")["t"].pipe(pd.to_datetime, utc=True)
     anchors = []
     for _, r in rounds.iterrows():
         if pd.notna(r["tweet_id"]):
             anchors.append((round_id(r), "A", ev_t[r["tweet_id"]]))
         anchors.append((round_id(r), "B", effective_time(r)))
+    busy = pd.concat([events.loc[events["kind"] == "trump_episode", "t"].pipe(pd.to_datetime, utc=True),
+                      pd.Series([t for _, _, t in anchors])])
     rows = []
-    for inst, price in prices.items():
-        price = price.dropna()
+    for inst, d in markets.items():
+        price = d["mid_open"].dropna()
+        cr = cg.closure_returns(cg.closures(d), price, HORIZONS)
+        ctl = cr[cg.control_mask(cr, bounds, busy)]
         for anchor in ("A", "B"):
-            sub = [(rid, _first_open(t, price)) for rid, a, t in anchors if a == anchor]
+            sub = [(rid, t) for rid, a, t in anchors if a == anchor]
+            pos = cg.locate([t for _, t in sub], cr)
+            closed = [(rid, cr.iloc[j]) for (rid, _), j in zip(sub, pos) if j >= 0]
+            for rid, c in closed:
+                pool = ctl[ctl["type"] == c["type"]]
+                for h in HORIZONS:
+                    x, cc = c[f"full_{h}"], pool[f"full_{h}"].dropna().abs().to_numpy()
+                    rows.append({"round": rid, "anchor": anchor, "t_rynek": c["t_open"], "instrument": inst,
+                                 "horizon": h, "closed": c["type"], "ret": x, "abs_ret": abs(x),
+                                 "ctl_abs": cc.mean() if len(cc) else np.nan, "ctl_n": len(cc),
+                                 "p": (1 + (cc >= abs(x)).sum()) / (len(cc) + 1) if len(cc) and np.isfinite(x) else np.nan})
+            sub = [(rid, _first_open(t, price)) for (rid, t), j in zip(sub, pos) if j < 0]
             sub = [(rid, t) for rid, t in sub if pd.notna(t)]
             if not sub:
                 continue
@@ -131,12 +152,12 @@ def round_significance(rounds: pd.DataFrame, events: pd.DataFrame, prices: dict,
             pl = HorizonTools.matched_placebo(times, price, bounds, k=k, seed=seed, exclude="1D")
             C = _fwd(pl["time"], price, HORIZONS).abs()
             order = np.argsort(times.asi8, kind="stable")   # matched_placebo numeruje zdarzenia po sortowaniu
-            for pos, i in enumerate(order):
-                c = C[pl["event_pos"].to_numpy() == pos]
+            for pos_, i in enumerate(order):
+                c = C[pl["event_pos"].to_numpy() == pos_]
                 for h in HORIZONS:
                     r_abs, cc = abs(R[h].iat[i]), c[h].dropna().to_numpy()
                     rows.append({"round": sub[i][0], "anchor": anchor, "t_rynek": times[i], "instrument": inst,
-                                 "horizon": h, "ret": R[h].iat[i], "abs_ret": r_abs,
+                                 "horizon": h, "closed": "", "ret": R[h].iat[i], "abs_ret": r_abs,
                                  "ctl_abs": cc.mean() if len(cc) else np.nan, "ctl_n": len(cc),
                                  "p": (1 + (cc >= r_abs).sum()) / (len(cc) + 1) if len(cc) and np.isfinite(r_abs) else np.nan})
     out = pd.DataFrame(rows)
