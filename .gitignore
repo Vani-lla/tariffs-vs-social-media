@@ -1,0 +1,4 @@
+data/m5/
+data_raw/
+clean_out/market/
+__pycache__/

@@ -1,0 +1,337 @@
+instrument,type,n,średnie z,średnio ponad rynek [%],p,name,sector,country
+0386hkhkd,ogłoszenie,14,-0.09938270900334235,-0.1384294147790581,0.8,Sinopec,energy,Hongkong
+0386hkhkd,tweet,4,-0.05885514872597486,-0.08197888623258519,0.935,Sinopec,energy,Hongkong
+0386hkhkd,wejście w życie,9,0.09454606587995837,0.13169249158809648,0.707,Sinopec,energy,Hongkong
+0700hkhkd,ogłoszenie,14,0.23511677468940875,0.27224051371756997,0.377,Tencent,communication,Hongkong
+0700hkhkd,tweet,4,-0.05326450853405096,-0.06167470264671479,0.927,Tencent,communication,Hongkong
+0700hkhkd,wejście w życie,9,0.08066492883327253,0.09340150949914568,0.77,Tencent,communication,Hongkong
+0857hkhkd,ogłoszenie,14,-0.21186336067265596,-0.3431247775271296,0.521,Petrochina Co,energy,Hongkong
+0857hkhkd,tweet,4,-0.12074216519371059,-0.19554881239823071,0.851,Petrochina Co,energy,Hongkong
+0857hkhkd,wejście w życie,9,0.0130669422129114,0.021162657032956982,0.871,Petrochina Co,energy,Hongkong
+0939hkhkd,ogłoszenie,14,0.128751891485368,0.15880046165248218,0.622,China Construction Bank,financials,Hongkong
+0939hkhkd,tweet,4,-0.061817460164366206,-0.07624463686734173,0.831,China Construction Bank,financials,Hongkong
+0939hkhkd,wejście w życie,9,0.01503792059658366,0.01854752350028383,0.987,China Construction Bank,financials,Hongkong
+0941hkhkd,ogłoszenie,14,-0.541454549106607,-0.5994250162282948,0.052,China Mobile,communication,Hongkong
+0941hkhkd,tweet,4,-0.27737398888130915,-0.30707084844114896,0.585,China Mobile,communication,Hongkong
+0941hkhkd,wejście w życie,9,-0.036773399514869555,-0.040710518800406756,0.95,China Mobile,communication,Hongkong
+1288hkhkd,ogłoszenie,14,-0.26778352280059325,-0.5175322190482596,0.345,Agricultural Bank Of China,financials,Hongkong
+1288hkhkd,tweet,4,-0.1285829880131486,-0.2485061008322546,0.744,Agricultural Bank Of China,financials,Hongkong
+1288hkhkd,wejście w życie,9,0.1868246491988604,0.36106693295239844,0.569,Agricultural Bank Of China,financials,Hongkong
+1299hkhkd,ogłoszenie,14,-0.1134640364258561,-0.10899659686233502,0.523,Aia Group,financials,Hongkong
+1299hkhkd,tweet,4,0.4403734902360943,0.4230345869590885,0.402,Aia Group,financials,Hongkong
+1299hkhkd,wejście w życie,9,-0.13936050448327655,-0.13387343870514629,0.564,Aia Group,financials,Hongkong
+1398hkhkd,ogłoszenie,14,-0.16337736536488298,-0.22334786926886535,0.539,Industrial And Commercial Bank Of China,financials,Hongkong
+1398hkhkd,tweet,4,1.2314710650698653,1.6835039409243302,0.016,Industrial And Commercial Bank Of China,financials,Hongkong
+1398hkhkd,wejście w życie,9,-0.4977158876897065,-0.6804111620265596,0.13,Industrial And Commercial Bank Of China,financials,Hongkong
+2018hkhkd,ogłoszenie,14,0.09332311123471695,0.2447525904653617,0.563,Aac Technologies,technology,Hongkong
+2018hkhkd,tweet,4,-0.4338238582510051,-1.1377622510415377,0.418,Aac Technologies,technology,Hongkong
+2018hkhkd,wejście w życie,9,-0.30306889001898063,-0.7948395091012882,0.426,Aac Technologies,technology,Hongkong
+2318hkhkd,ogłoszenie,14,0.3404312107763067,0.3506372129234129,0.252,Ping An Insurance,financials,Hongkong
+2318hkhkd,tweet,4,-0.3706999693848383,-0.38181341775182676,0.409,Ping An Insurance,financials,Hongkong
+2318hkhkd,wejście w życie,9,0.4547081104047307,0.4683400918570619,0.191,Ping An Insurance,financials,Hongkong
+2628hkhkd,ogłoszenie,14,-0.3365580129387679,-0.739724991745254,0.247,China Life Insurance Company,financials,Hongkong
+2628hkhkd,tweet,4,-1.8074944522274716,-3.9727142642621214,0.005,China Life Insurance Company,financials,Hongkong
+2628hkhkd,wejście w życie,9,-0.17514774288407745,-0.38495937603094865,0.569,China Life Insurance Company,financials,Hongkong
+3968hkhkd,ogłoszenie,14,0.07368313534002542,0.13215259998364537,0.871,China Merchants Bank Co,financials,Hongkong
+3968hkhkd,tweet,4,-0.5259679167109947,-0.9433369980875655,0.232,China Merchants Bank Co,financials,Hongkong
+3968hkhkd,wejście w życie,9,0.5636834893434519,1.010980848478169,0.119,China Merchants Bank Co,financials,Hongkong
+3988hkhkd,ogłoszenie,14,-0.6752836583287694,-1.4423586130399169,0.014,Bank Of China,financials,Hongkong
+3988hkhkd,tweet,4,-0.5629129501590255,-1.2023426482183384,0.236,Bank Of China,financials,Hongkong
+3988hkhkd,wejście w życie,9,-0.5655054610241659,-1.2078800699071572,0.088,Bank Of China,financials,Hongkong
+7203jpjpy,ogłoszenie,14,0.34603377333959423,0.28682751572874815,0.204,Toyota Motor,consumer_discretionary,Japonia
+7203jpjpy,tweet,4,0.20008612013319033,0.1658514549482563,0.637,Toyota Motor,consumer_discretionary,Japonia
+7203jpjpy,wejście w życie,9,0.15653054824949647,0.1297482261825359,0.669,Toyota Motor,consumer_discretionary,Japonia
+aaplususd,ogłoszenie,14,-0.19186112186257187,-0.22484528836010206,0.338,Apple,technology,USA
+aaplususd,tweet,4,-0.8044150854455138,-0.9427076214938805,0.061,Apple,technology,USA
+aaplususd,wejście w życie,9,0.2721831468749587,0.31897602574062084,0.439,Apple,technology,USA
+aaususd,ogłoszenie,14,0.13402536637615006,0.3119585616171699,0.371,Alcoa,materials,USA
+aaususd,tweet,4,-0.3839819867444373,-0.8937596778173327,0.506,Alcoa,materials,USA
+aaususd,wejście w życie,9,-0.2608510587278114,-0.6071591018722605,0.595,Alcoa,materials,USA
+abibeeur,ogłoszenie,14,0.09268638499839969,0.12825452217549696,0.624,Anheuser-Busch Inbev Nv,consumer_staples,Belgia
+abibeeur,tweet,4,0.5825618970629525,0.80611837161143,0.147,Anheuser-Busch Inbev Nv,consumer_staples,Belgia
+abibeeur,wejście w życie,9,-0.251232159752127,-0.3476417880002926,0.447,Anheuser-Busch Inbev Nv,consumer_staples,Belgia
+abtususd,ogłoszenie,14,0.24312600646089264,0.21725304263595424,0.441,Abbott Laboratories,health_care,USA
+abtususd,tweet,4,-0.2378239658908119,-0.2125152341933408,0.531,Abbott Laboratories,health_care,USA
+abtususd,wejście w życie,9,0.5004209934932341,0.447167232407117,0.151,Abbott Laboratories,health_care,USA
+adbeususd,ogłoszenie,14,-0.22019170675553282,-0.28055344026494294,0.284,Adobe Systems,technology,USA
+adbeususd,tweet,4,0.0014996512379951144,0.0019107545884288271,0.962,Adobe Systems,technology,USA
+adbeususd,wejście w życie,9,0.5050456545416673,0.6434951522939877,0.158,Adobe Systems,technology,USA
+adsdeeur,ogłoszenie,14,0.20278223194647355,0.28589124571417807,0.581,Adidas,consumer_discretionary,Niemcy
+adsdeeur,tweet,4,-0.2610819135681932,-0.36808468270116673,0.414,Adidas,consumer_discretionary,Niemcy
+adsdeeur,wejście w życie,9,0.008399846734498685,0.01184247073169548,0.841,Adidas,consumer_discretionary,Niemcy
+airfreur,ogłoszenie,14,0.07066745137506822,0.08578953599090425,0.981,Airbus Group,industrials,Francja
+airfreur,tweet,4,0.12583390853248744,0.15276102951029286,0.823,Airbus Group,industrials,Francja
+airfreur,wejście w życie,9,0.2530589793054889,0.30721091521646476,0.496,Airbus Group,industrials,Francja
+alvdeeur,ogłoszenie,14,-0.4380782417090323,-0.2737402342476981,0.107,Allianz,financials,Niemcy
+alvdeeur,tweet,4,0.1530065150591572,0.09560858149521302,0.778,Allianz,financials,Niemcy
+alvdeeur,wejście w życie,9,0.043101218569358245,0.026932489551430034,0.98,Allianz,financials,Niemcy
+amatususd,ogłoszenie,14,-0.031756055378653725,-0.057949197749135664,0.954,Applied Materials,technology,USA
+amatususd,tweet,4,-0.05315769113507763,-0.09700340671230687,0.989,Applied Materials,technology,USA
+amatususd,wejście w życie,9,-0.31386138251954737,-0.5727416426433194,0.367,Applied Materials,technology,USA
+amdususd,ogłoszenie,14,-0.32146296505528943,-1.0006069816706618,0.142,Amd,technology,USA
+amdususd,tweet,4,-0.07315655482679075,-0.2277119527659098,0.793,Amd,technology,USA
+amdususd,wejście w życie,9,0.7877853595290387,2.452113047196938,0.048,Amd,technology,USA
+amgnususd,ogłoszenie,14,-0.13529760369570337,-0.1519481086538883,0.538,Amgen,health_care,USA
+amgnususd,tweet,4,0.4973733335902323,0.5585829702046324,0.305,Amgen,health_care,USA
+amgnususd,wejście w życie,9,-0.12083616190420828,-0.13570695826686363,0.686,Amgen,health_care,USA
+amznususd,ogłoszenie,14,-0.19654506388543738,-0.25111256971408036,0.387,Amazon.Com,consumer_discretionary,USA
+amznususd,tweet,4,-0.16456057918662573,-0.21024811865678594,0.701,Amazon.Com,consumer_discretionary,USA
+amznususd,wejście w życie,9,-0.09822169686250103,-0.12549133625251807,0.673,Amazon.Com,consumer_discretionary,USA
+avgoususd,ogłoszenie,14,-0.01804201764687497,-0.030929814147968908,0.91,Broadcom Limited,technology,USA
+avgoususd,tweet,4,-0.16298949103751909,-0.2794163471365238,0.65,Broadcom Limited,technology,USA
+avgoususd,wejście w życie,9,-0.08318690470760554,-0.14260907801499098,0.757,Broadcom Limited,technology,USA
+azngbgbx,ogłoszenie,14,0.18464022417389156,0.22522005996449398,0.624,Astrazeneca,health_care,W. Brytania
+azngbgbx,tweet,4,0.9273724018635632,1.1311883360823072,0.082,Astrazeneca,health_care,W. Brytania
+azngbgbx,wejście w życie,9,0.07702869591207492,0.09395789888104665,0.944,Astrazeneca,health_care,W. Brytania
+babaususd,ogłoszenie,14,-0.2958737068751879,-0.4719857734918725,0.306,Alibaba,consumer_discretionary,USA
+babaususd,tweet,4,-1.4563059675687648,-2.323138834481596,0.003,Alibaba,consumer_discretionary,USA
+babaususd,wejście w życie,9,-0.02605673005427829,-0.041566403514609954,0.958,Alibaba,consumer_discretionary,USA
+bacususd,ogłoszenie,14,-0.18089800225563582,-0.19161487017208753,0.516,Bank Of America,financials,USA
+bacususd,tweet,4,-0.7662780351690157,-0.8116743379904229,0.132,Bank Of America,financials,USA
+bacususd,wejście w życie,9,-0.571137778943013,-0.6049734656985707,0.092,Bank Of America,financials,USA
+basdeeur,ogłoszenie,14,-0.20194360052794416,-0.16356356870961744,0.656,Basf,materials,Niemcy
+basdeeur,tweet,4,-1.5215821326174273,-1.2324005467123402,0.014,Basf,materials,Niemcy
+basdeeur,wejście w życie,9,-0.2095177438094154,-0.16969822166121704,0.678,Basf,materials,Niemcy
+batsgbgbx,ogłoszenie,14,0.2312886250177048,0.3710884820177234,0.279,British American Tobacco,consumer_staples,W. Brytania
+batsgbgbx,tweet,4,0.3521930113652342,0.5650721904493619,0.369,British American Tobacco,consumer_staples,W. Brytania
+batsgbgbx,wejście w życie,9,-0.1381425263092183,-0.2216412518612064,0.747,British American Tobacco,consumer_staples,W. Brytania
+baususd,ogłoszenie,14,0.36866775044282374,0.5700520689391263,0.177,Boeing Co,industrials,USA
+baususd,tweet,4,-0.6724632973859842,-1.0397955706732176,0.178,Boeing Co,industrials,USA
+baususd,wejście w życie,9,-0.0711160756341365,-0.10996314703788602,0.822,Boeing Co,industrials,USA
+bayndeeur,ogłoszenie,14,-0.41271422030313615,-0.6237232405232468,0.172,Bayer,health_care,Niemcy
+bayndeeur,tweet,4,0.5015306020456108,0.757948907357012,0.188,Bayer,health_care,Niemcy
+bayndeeur,wejście w życie,9,-0.19781682584880533,-0.2989549319570708,0.614,Bayer,health_care,Niemcy
+bbyususd,ogłoszenie,14,-0.0793894166319393,-0.14301862827498749,0.732,Best Buy,consumer_discretionary,USA
+bbyususd,tweet,4,-0.7857670765759966,-1.4155454744875227,0.1,Best Buy,consumer_discretionary,USA
+bbyususd,wejście w życie,9,-0.044271493431129884,-0.07975431147906958,0.896,Best Buy,consumer_discretionary,USA
+bmwdeeur,ogłoszenie,14,-0.13414046272433916,-0.12230517613827312,0.679,Bmw,consumer_discretionary,Niemcy
+bmwdeeur,tweet,4,-0.7448903691336206,-0.6791682833822545,0.147,Bmw,consumer_discretionary,Niemcy
+bmwdeeur,wejście w życie,9,-0.6320281959685627,-0.5762640016468668,0.101,Bmw,consumer_discretionary,Niemcy
+bnpfreur,ogłoszenie,14,-0.3083232020771011,-0.3138958982757629,0.321,Bnp Paribas,financials,Francja
+bnpfreur,tweet,4,0.3880687625114669,0.39508279617191866,0.327,Bnp Paribas,financials,Francja
+bnpfreur,wejście w życie,9,-0.13280447610702242,-0.1352048111910548,0.736,Bnp Paribas,financials,Francja
+bpgbgbx,ogłoszenie,14,-0.2902870338769907,-0.2846952207493252,0.284,Bp,energy,W. Brytania
+bpgbgbx,tweet,4,-0.01388067557575437,-0.013613291452982098,0.992,Bp,energy,W. Brytania
+bpgbgbx,wejście w życie,9,0.07963888374324142,0.07810479608648167,0.784,Bp,energy,W. Brytania
+brkbususd,ogłoszenie,14,0.09826420888955327,0.07283712526902829,0.619,Berkshire Hathaway,financials,USA
+brkbususd,tweet,4,-1.2455189241440912,-0.9232254442184106,0.016,Berkshire Hathaway,financials,USA
+brkbususd,wejście w życie,9,-0.44565673054639415,-0.33033752041170955,0.169,Berkshire Hathaway,financials,USA
+catususd,ogłoszenie,14,0.14861511069487365,0.19341037928294091,0.451,Caterpillar,industrials,USA
+catususd,tweet,4,-0.5577044390926125,-0.7258065925351608,0.271,Caterpillar,industrials,USA
+catususd,wejście w życie,9,-0.30864588032866425,-0.4016773025257603,0.426,Caterpillar,industrials,USA
+cmcsaususd,ogłoszenie,14,0.5519452694732229,0.6939777716435385,0.037,Comcast,communication,USA
+cmcsaususd,tweet,4,0.6159001594049037,0.7743902227600328,0.188,Comcast,communication,USA
+cmcsaususd,wejście w życie,9,-0.4462140604941653,-0.5610386690573477,0.186,Comcast,communication,USA
+crmususd,ogłoszenie,14,0.4881900369776689,0.6650666153273633,0.1,Salesforce.Com,technology,USA
+crmususd,tweet,4,0.4211774571668079,0.5737746464967852,0.394,Salesforce.Com,technology,USA
+crmususd,wejście w życie,9,0.4183612611126022,0.5699381118770618,0.226,Salesforce.Com,technology,USA
+cscoususd,ogłoszenie,14,-0.07324225215702942,-0.07751455727563866,0.748,Cisco Systems,technology,USA
+cscoususd,tweet,4,0.1403754201776221,0.1485636804848827,0.742,Cisco Systems,technology,USA
+cscoususd,wejście w życie,9,0.014337408032411594,0.015173725593935176,0.998,Cisco Systems,technology,USA
+cususd,ogłoszenie,14,-0.04072406678058573,-0.04168088051168468,0.975,Citigroup,financials,USA
+cususd,tweet,4,-0.6262600275774413,-0.6409740343305727,0.225,Citigroup,financials,USA
+cususd,wejście w życie,9,-0.2490101126052453,-0.2548606160976121,0.505,Citigroup,financials,USA
+cvxususd,ogłoszenie,14,0.13525080849630705,0.14416758582146763,0.507,Chevron,energy,USA
+cvxususd,tweet,4,0.4765254285732282,0.5079416632235385,0.285,Chevron,energy,USA
+cvxususd,wejście w życie,9,0.03121709060409852,0.03327516218792725,0.81,Chevron,energy,USA
+daideeur,ogłoszenie,14,-0.2535447958122298,-0.26089757304760425,0.464,Daimler,consumer_discretionary,Niemcy
+daideeur,tweet,4,-0.020758874082466267,-0.021360879642456573,0.895,Daimler,consumer_discretionary,Niemcy
+daideeur,wejście w życie,9,-1.0730375980328426,-1.1041555959323528,0.011,Daimler,consumer_discretionary,Niemcy
+deususd,ogłoszenie,14,-0.21083448586859538,-0.2833682625327173,0.454,Deere,industrials,USA
+deususd,tweet,4,-0.8371561595556267,-1.1251645356997815,0.107,Deere,industrials,USA
+deususd,wejście w życie,9,-0.06633951339590555,-0.08916241842892836,0.903,Deere,industrials,USA
+disususd,ogłoszenie,14,-0.12502859348251508,-0.13722369290004938,0.582,Walt Disney,communication,USA
+disususd,tweet,4,0.4236228671458494,0.46494239923437936,0.317,Walt Disney,communication,USA
+disususd,wejście w życie,9,0.07060953668241354,0.07749668381958817,0.776,Walt Disney,communication,USA
+fbususd,ogłoszenie,14,-0.43961560612566214,-0.7825943337542375,0.101,Facebook,communication,USA
+fbususd,tweet,4,-0.006784560823162006,-0.012077730597443468,0.966,Facebook,communication,USA
+fbususd,wejście w życie,9,-0.04492391750898541,-0.07997260061446773,0.897,Facebook,communication,USA
+fpfreur,ogłoszenie,14,-0.17278726083166868,-0.14718151711879554,0.525,Total,energy,Francja
+fpfreur,tweet,4,-0.8501340573388981,-0.7241507256451818,0.087,Total,energy,Francja
+fpfreur,wejście w życie,9,0.5778668461838709,0.49223142206562176,0.085,Total,energy,Francja
+fususd,ogłoszenie,14,-0.07503558039936055,-0.11609990483819553,0.977,Ford,consumer_discretionary,USA
+fususd,tweet,4,-0.25611971831831504,-0.39628499927209504,0.61,Ford,consumer_discretionary,USA
+fususd,wejście w życie,9,-0.22574603409200306,-0.349288869842672,0.594,Ford,consumer_discretionary,USA
+geususd,ogłoszenie,14,-0.29245428441721893,-0.6833881668398567,0.381,General Electric,industrials,USA
+geususd,tweet,4,-0.13614123312518153,-0.31812598650121743,0.847,General Electric,industrials,USA
+geususd,wejście w życie,9,0.0716993325699099,0.16754234100633023,0.666,General Electric,industrials,USA
+gmususd,ogłoszenie,14,-0.15001808308707165,-0.2252454807976645,0.694,Gm,consumer_discretionary,USA
+gmususd,tweet,4,-0.32023972591062166,-0.4808257081340252,0.563,Gm,consumer_discretionary,USA
+gmususd,wejście w życie,9,-0.49410697504702217,-0.7418796512374406,0.159,Gm,consumer_discretionary,USA
+googlususd,ogłoszenie,14,-0.23753306097755167,-0.2517368784753083,0.337,Alphabet,communication,USA
+googlususd,tweet,4,-0.17128016351040923,-0.18152224170144335,0.679,Alphabet,communication,USA
+googlususd,wejście w życie,9,0.2579586651599318,0.2733838770728235,0.365,Alphabet,communication,USA
+gskgbgbx,ogłoszenie,14,0.3398756716205402,0.3356390052258025,0.262,Glaxosmithkline,health_care,W. Brytania
+gskgbgbx,tweet,4,0.2084110563457519,0.20581314130669712,0.789,Glaxosmithkline,health_care,W. Brytania
+gskgbgbx,wejście w życie,9,0.2545133944926309,0.25134079805371473,0.531,Glaxosmithkline,health_care,W. Brytania
+hdususd,ogłoszenie,14,0.42941737309898154,0.399005093199305,0.105,Home Depot,consumer_discretionary,USA
+hdususd,tweet,4,0.09921254485054995,0.0921860948916689,0.823,Home Depot,consumer_discretionary,USA
+hdususd,wejście w życie,9,-0.43595674378697225,-0.4050813313170046,0.178,Home Depot,consumer_discretionary,USA
+honususd,ogłoszenie,14,-0.25856465885180885,-0.18795034358636473,0.355,Honeywell International,industrials,USA
+honususd,tweet,4,-0.45703287797867787,-0.33221665647504117,0.321,Honeywell International,industrials,USA
+honususd,wejście w życie,9,0.30063975868416026,0.2185346837086293,0.346,Honeywell International,industrials,USA
+hsbagbgbx,ogłoszenie,14,-0.08263029437432581,-0.06303813798456619,0.929,Hsbc,financials,W. Brytania
+hsbagbgbx,tweet,4,-0.2127681490405321,-0.16231949842968524,0.712,Hsbc,financials,W. Brytania
+hsbagbgbx,wejście w życie,9,-0.4075958330476145,-0.31095232759540037,0.282,Hsbc,financials,W. Brytania
+ibmususd,ogłoszenie,14,-0.22121011682910582,-0.24120444736232954,0.488,Intl Business Machines,technology,USA
+ibmususd,tweet,4,0.7068509114178279,0.770740443068484,0.078,Intl Business Machines,technology,USA
+ibmususd,wejście w życie,9,-0.22711511222730657,-0.24764317255318705,0.49,Intl Business Machines,technology,USA
+intcususd,ogłoszenie,14,-0.47901672009725704,-0.6972620147363573,0.07,Intel,technology,USA
+intcususd,tweet,4,-0.3759352764476719,-0.5472155297901763,0.366,Intel,technology,USA
+intcususd,wejście w życie,9,-0.06738524190470492,-0.09808670044843476,0.8,Intel,technology,USA
+itxeseur,ogłoszenie,14,0.2477087330331417,0.3045454107592833,0.327,Inditex,consumer_discretionary,Hiszpania
+itxeseur,tweet,4,-0.1747973977905689,-0.21490459645062385,0.648,Inditex,consumer_discretionary,Hiszpania
+itxeseur,wejście w życie,9,-0.025473628693481923,-0.03131854343200718,0.857,Inditex,consumer_discretionary,Hiszpania
+jnjususd,ogłoszenie,14,-0.06195672761441622,-0.0655102422942925,0.796,Johnson & Johnson,health_care,USA
+jnjususd,tweet,4,0.1275388884186855,0.1348538537130347,0.739,Johnson & Johnson,health_care,USA
+jnjususd,wejście w życie,9,-0.1188628544356205,-0.1256802076818674,0.668,Johnson & Johnson,health_care,USA
+jpmususd,ogłoszenie,14,0.00991038694434979,0.008553131033941914,0.954,Jpmorgan Chase &,financials,USA
+jpmususd,tweet,4,-0.5370767246898663,-0.4635225271574052,0.259,Jpmorgan Chase &,financials,USA
+jpmususd,wejście w życie,9,-0.23444156713215974,-0.20233412224406447,0.459,Jpmorgan Chase &,financials,USA
+koususd,ogłoszenie,14,-0.056705105352835135,-0.0528481220724491,0.736,Coca-Cola,consumer_staples,USA
+koususd,tweet,4,0.25482670658683126,0.23749383434216131,0.616,Coca-Cola,consumer_staples,USA
+koususd,wejście w życie,9,-0.025736628825499232,-0.023986067805361944,0.853,Coca-Cola,consumer_staples,USA
+maususd,ogłoszenie,14,0.3728798899972944,0.3598017165992669,0.283,Mastercard,financials,USA
+maususd,tweet,4,0.8748232950708368,0.8441402492631016,0.099,Mastercard,financials,USA
+maususd,wejście w życie,9,0.5524731595187249,0.5330960357537655,0.158,Mastercard,financials,USA
+mcdususd,ogłoszenie,14,0.0009069088452071185,0.0009377465477899921,0.997,Mcdonald'S,consumer_discretionary,USA
+mcdususd,tweet,4,-0.10245933380371772,-0.1059432676956154,0.817,Mcdonald'S,consumer_discretionary,USA
+mcdususd,wejście w życie,9,-0.004659520664717269,-0.0048179587626547915,0.991,Mcdonald'S,consumer_discretionary,USA
+mmmususd,ogłoszenie,14,0.01675063526820797,0.019094521662521034,0.731,3M,industrials,USA
+mmmususd,tweet,4,0.13712091460734618,0.15630799861805933,0.602,3M,industrials,USA
+mmmususd,wejście w życie,9,-0.44443230185714877,-0.5066209179207619,0.204,3M,industrials,USA
+moususd,ogłoszenie,14,0.12038642207983889,0.17762064992615248,0.505,Altria,consumer_staples,USA
+moususd,tweet,4,0.4954744587189114,0.7310333994401521,0.235,Altria,consumer_staples,USA
+moususd,wejście w życie,9,-0.28835792997011983,-0.425449332638902,0.448,Altria,consumer_staples,USA
+mrkususd,ogłoszenie,14,0.1406949103043759,0.14583043207662827,0.811,Merck &,health_care,USA
+mrkususd,tweet,4,0.4574052213321575,0.47410102410008587,0.407,Merck &,health_care,USA
+mrkususd,wejście w życie,9,0.12580578815866975,0.1303978403001901,0.865,Merck &,health_care,USA
+msftususd,ogłoszenie,14,0.05808930932649598,0.04697508309477895,0.921,Microsoft,technology,USA
+msftususd,tweet,4,0.9554110932092654,0.772612310484258,0.093,Microsoft,technology,USA
+msftususd,wejście w życie,9,0.42877141442992545,0.3467345894629973,0.307,Microsoft,technology,USA
+msususd,ogłoszenie,14,-0.04960378743447403,-0.05373101759023833,0.971,Morgan Stanley,financials,USA
+msususd,tweet,4,-0.9750050317328041,-1.0561292840755374,0.072,Morgan Stanley,financials,USA
+msususd,wejście w życie,9,-0.4858350950205227,-0.526258485221243,0.185,Morgan Stanley,financials,USA
+muususd,ogłoszenie,14,-0.024637951400325677,-0.05747112393719691,0.948,Micron,technology,USA
+muususd,tweet,4,-0.41149715998902797,-0.9598689394777107,0.408,Micron,technology,USA
+muususd,wejście w życie,9,-0.21245912762854774,-0.49558766705610147,0.531,Micron,technology,USA
+nesnchchf,ogłoszenie,14,0.2183787986038752,0.13724776139867476,0.529,Nestle,consumer_staples,Szwajcaria
+nesnchchf,tweet,4,0.38616906392673356,0.24270139722448938,0.482,Nestle,consumer_staples,Szwajcaria
+nesnchchf,wejście w życie,9,-0.04528551546733087,-0.028461259341161733,0.817,Nestle,consumer_staples,Szwajcaria
+nflxususd,ogłoszenie,14,-0.06578912574100418,-0.1333390743009142,0.753,Netflix,communication,USA
+nflxususd,tweet,4,-0.21223562555975187,-0.43015166301525654,0.621,Netflix,communication,USA
+nflxususd,wejście w życie,9,0.09693475075298003,0.19646392602746446,0.797,Netflix,communication,USA
+nkeususd,ogłoszenie,14,0.24873810322667772,0.3035488339254332,0.373,Nike,consumer_discretionary,USA
+nkeususd,tweet,4,-0.7928484216658589,-0.9675566821258906,0.075,Nike,consumer_discretionary,USA
+nkeususd,wejście w życie,9,0.12011842391806273,0.1465871414162098,0.737,Nike,consumer_discretionary,USA
+novnchchf,ogłoszenie,14,0.05751215786393532,0.04882470839198707,0.878,Novartis,health_care,Szwajcaria
+novnchchf,tweet,4,0.4972016209151858,0.4220972582986673,0.213,Novartis,health_care,Szwajcaria
+novnchchf,wejście w życie,9,0.01658510325502828,0.014079854767291487,0.964,Novartis,health_care,Szwajcaria
+novobdkdkk,ogłoszenie,14,-0.06369562941835426,-0.08440678758647019,0.774,Novo Nordisk A/S,health_care,Dania
+novobdkdkk,tweet,4,-0.460267975066787,-0.6099278955099277,0.323,Novo Nordisk A/S,health_care,Dania
+novobdkdkk,wejście w życie,9,0.24229544753720303,0.3210798065769368,0.432,Novo Nordisk A/S,health_care,Dania
+nvdaususd,ogłoszenie,14,-0.3616674392319708,-0.7798263967654704,0.183,Nvidia,technology,USA
+nvdaususd,tweet,4,-0.3039004288845454,-0.6552693185092417,0.483,Nvidia,technology,USA
+nvdaususd,wejście w życie,9,0.07558190534461486,0.16296950875844723,0.781,Nvidia,technology,USA
+orfreur,ogłoszenie,14,0.6596441097523957,0.6241177857795339,0.039,L'Oreal,consumer_staples,Francja
+orfreur,tweet,4,-0.3952786693880625,-0.3739902232992873,0.325,L'Oreal,consumer_staples,Francja
+orfreur,wejście w życie,9,-0.12476885298272153,-0.11804920123831301,0.575,L'Oreal,consumer_staples,Francja
+pclnususd,ogłoszenie,14,-0.030106848480727328,-0.03874239559845081,0.86,Priceline,consumer_discretionary,USA
+pclnususd,tweet,4,-0.07565034478855448,-0.09734913260129362,0.798,Priceline,consumer_discretionary,USA
+pclnususd,wejście w życie,9,0.387844383631472,0.4990897851997563,0.183,Priceline,consumer_discretionary,USA
+pepususd,ogłoszenie,14,0.2397592217855025,0.22306515604072993,0.398,Pepsico,consumer_staples,USA
+pepususd,tweet,4,-0.01966170236186009,-0.018292688275817197,0.944,Pepsico,consumer_staples,USA
+pepususd,wejście w życie,9,-0.29202461365597077,-0.2716913890852555,0.329,Pepsico,consumer_staples,USA
+pfeususd,ogłoszenie,14,0.4653008687482761,0.4605822913991204,0.06,Pfizer,health_care,USA
+pfeususd,tweet,4,-0.07580864007301055,-0.07503987096909485,0.869,Pfizer,health_care,USA
+pfeususd,wejście w życie,9,0.18571425704085456,0.183830944230703,0.519,Pfizer,health_care,USA
+pgususd,ogłoszenie,14,0.06539312356507412,0.06802734360660388,0.918,Procter & Gamble,consumer_staples,USA
+pgususd,tweet,4,0.249560794873014,0.259613809801723,0.642,Procter & Gamble,consumer_staples,USA
+pgususd,wejście w życie,9,-0.2122467501113133,-0.2207966497400779,0.41,Procter & Gamble,consumer_staples,USA
+pmususd,ogłoszenie,14,0.1117799548702187,0.18006464199450786,0.536,Philip Morris International,consumer_staples,USA
+pmususd,tweet,4,0.3099548274548931,0.4993015528136041,0.407,Philip Morris International,consumer_staples,USA
+pmususd,wejście w życie,9,-0.4844384186378163,-0.7803745360398646,0.147,Philip Morris International,consumer_staples,USA
+ppgususd,ogłoszenie,14,0.10306650511182805,0.11613960748934314,0.714,Ppg Industries,materials,USA
+ppgususd,tweet,4,-0.05317367916635868,-0.05991830440398278,0.903,Ppg Industries,materials,USA
+ppgususd,wejście w życie,9,-0.6241956337026706,-0.703369497356426,0.075,Ppg Industries,materials,USA
+rdsbgbgbx,ogłoszenie,14,-0.1448442647838187,-0.12901713781623186,0.644,Royal Dutch Shell,energy,W. Brytania
+rdsbgbgbx,tweet,4,-0.4177319775476965,-0.37208642121906826,0.371,Royal Dutch Shell,energy,W. Brytania
+rdsbgbgbx,wejście w życie,9,0.35549404117087074,0.31664922163846165,0.249,Royal Dutch Shell,energy,W. Brytania
+riogbgbx,ogłoszenie,14,-0.02603991967351693,-0.03254348586820349,0.8,Rio Tinto,materials,W. Brytania
+riogbgbx,tweet,4,-0.18335539184216582,-0.22914907872557702,0.618,Rio Tinto,materials,W. Brytania
+riogbgbx,wejście w życie,9,0.18961976356791987,0.23697800044600714,0.643,Rio Tinto,materials,W. Brytania
+rogchchf,ogłoszenie,14,0.2379394970400572,0.16458819050572215,0.42,Roche Holding,health_care,Szwajcaria
+rogchchf,tweet,4,0.8283763120709141,0.5730068355931763,0.094,Roche Holding,health_care,Szwajcaria
+rogchchf,wejście w życie,9,0.04943809782705223,0.034197462651732596,0.997,Roche Holding,health_care,Szwajcaria
+saneseur,ogłoszenie,14,-0.25449701609018616,-0.27602551834814165,0.502,Banco Santander,financials,Hiszpania
+saneseur,tweet,4,0.6329727135866667,0.6865173668915439,0.14,Banco Santander,financials,Hiszpania
+saneseur,wejście w życie,9,-0.07529160639855756,-0.08166070079211246,0.938,Banco Santander,financials,Hiszpania
+sanfreur,ogłoszenie,14,0.004705573058729318,0.0048069793937660105,0.887,Sanofi,health_care,Francja
+sanfreur,tweet,4,-0.04285269353923726,-0.04377618033755666,0.876,Sanofi,health_care,Francja
+sanfreur,wejście w życie,9,0.08529478444757532,0.08713290944969954,0.866,Sanofi,health_care,Francja
+sapdeeur,ogłoszenie,14,0.3457000245342063,0.36365417416444773,0.205,Sap,technology,Niemcy
+sapdeeur,tweet,4,-0.3340348490219873,-0.3513831603770026,0.353,Sap,technology,Niemcy
+sapdeeur,wejście w życie,9,0.0796447262985417,0.08378112558040565,0.899,Sap,technology,Niemcy
+siedeeur,ogłoszenie,14,-0.3543607729334982,-0.27021086036420905,0.183,Siemens,industrials,Niemcy
+siedeeur,tweet,4,0.3768579943800584,0.2873656755333813,0.371,Siemens,industrials,Niemcy
+siedeeur,wejście w życie,9,0.3944584509488011,0.3007865586431927,0.203,Siemens,industrials,Niemcy
+stzususd,ogłoszenie,14,0.019454537531820422,0.029033539961492237,0.85,Constellation Brands,consumer_staples,USA
+stzususd,tweet,4,0.050416208600686546,0.07524008240857899,0.903,Constellation Brands,consumer_staples,USA
+stzususd,wejście w życie,9,-0.1570007000846607,-0.2343045211141404,0.62,Constellation Brands,consumer_staples,USA
+tkadeeur,ogłoszenie,14,-0.23242352140276917,-0.510778993130761,0.478,Thyssenkrupp,materials,Niemcy
+tkadeeur,tweet,4,-0.03387581500474661,-0.07444622891511808,0.887,Thyssenkrupp,materials,Niemcy
+tkadeeur,wejście w życie,9,1.432252581239097,3.1475494689132764,0.003,Thyssenkrupp,materials,Niemcy
+tslaususd,ogłoszenie,14,-0.23546582004705002,-0.7430043031742757,0.354,Tesla,consumer_discretionary,USA
+tslaususd,tweet,4,-0.2181244820642526,-0.6882843071194621,0.597,Tesla,consumer_discretionary,USA
+tslaususd,wejście w życie,9,-0.07775995020217584,-0.24536885057580513,0.811,Tesla,consumer_discretionary,USA
+tsmususd,ogłoszenie,14,-0.09813348849404703,-0.12270277309033176,0.707,Taiwan Semiconductor Manufacturing Company Limited,technology,USA
+tsmususd,tweet,4,-0.6631288206179009,-0.829153701296103,0.151,Taiwan Semiconductor Manufacturing Company Limited,technology,USA
+tsmususd,wejście w życie,9,0.16338027433010774,0.20428513279418856,0.659,Taiwan Semiconductor Manufacturing Company Limited,technology,USA
+tsnususd,ogłoszenie,14,-0.09447473008916682,-0.13638713224437624,0.643,Tyson Foods,consumer_staples,USA
+tsnususd,tweet,4,0.6164796949861181,0.8899723514074972,0.187,Tyson Foods,consumer_staples,USA
+tsnususd,wejście w życie,9,-0.2934719880173877,-0.4236667604339325,0.321,Tyson Foods,consumer_staples,USA
+tususd,ogłoszenie,14,0.32483294742261476,0.3956460819927132,0.159,At&T,communication,USA
+tususd,tweet,4,0.230782629885609,0.2810929249348023,0.62,At&T,communication,USA
+tususd,wejście w życie,9,-0.30042521023997265,-0.3659174917642829,0.367,At&T,communication,USA
+txnususd,ogłoszenie,14,0.05283853356311644,0.06955355767743432,0.828,Texas Instruments,technology,USA
+txnususd,tweet,4,-0.3266293873094885,-0.4299558371020697,0.436,Texas Instruments,technology,USA
+txnususd,wejście w życie,9,0.14589741011697557,0.19205082437493806,0.612,Texas Instruments,technology,USA
+ulvrgbgbx,ogłoszenie,14,0.6006099480286328,0.5936537118589176,0.029,Unilever,consumer_staples,W. Brytania
+ulvrgbgbx,tweet,4,0.1384684261972908,0.13686469139762808,0.818,Unilever,consumer_staples,W. Brytania
+ulvrgbgbx,wejście w życie,9,-0.1688896933668085,-0.16693362088158503,0.548,Unilever,consumer_staples,W. Brytania
+unhususd,ogłoszenie,14,0.1211455988937016,0.15208570430658827,0.661,Unitedhealth,health_care,USA
+unhususd,tweet,4,1.031089739613167,1.2944259691180415,0.037,Unitedhealth,health_care,USA
+unhususd,wejście w życie,9,0.19998613473053833,0.2510618002617962,0.572,Unitedhealth,health_care,USA
+unpususd,ogłoszenie,14,0.4852040891082883,0.5748944830968415,0.073,Union Pacific,industrials,USA
+unpususd,tweet,4,-0.4872253928454707,-0.5772894265716683,0.267,Union Pacific,industrials,USA
+unpususd,wejście w życie,9,0.10126679943049953,0.11998605457027682,0.747,Union Pacific,industrials,USA
+upsususd,ogłoszenie,14,-0.24731189593613748,-0.3048301363706954,0.393,United Parcel,industrials,USA
+upsususd,tweet,4,0.024996720750028872,0.030810300354573848,0.887,United Parcel,industrials,USA
+upsususd,wejście w życie,9,-0.306689196188077,-0.3780170344962766,0.4,United Parcel,industrials,USA
+vfcususd,ogłoszenie,14,-0.18742458217207972,-0.27339091196518484,0.344,Vf,consumer_discretionary,USA
+vfcususd,tweet,4,-0.7715904589059037,-1.1254970760998966,0.081,Vf,consumer_discretionary,USA
+vfcususd,wejście w życie,9,-0.10770683596158542,-0.15710890090920493,0.598,Vf,consumer_discretionary,USA
+vkfreur,ogłoszenie,14,-0.1791974147243723,-0.6752230960415001,0.484,Vallourec,energy,Francja
+vkfreur,tweet,4,0.6343169469489462,2.390131874665971,0.111,Vallourec,energy,Francja
+vkfreur,wejście w życie,9,0.08750298477491471,0.32971478067062904,0.643,Vallourec,energy,Francja
+vow3deeur,ogłoszenie,14,0.3935653724418164,0.43712837832004914,0.155,Volkswagen,consumer_discretionary,Niemcy
+vow3deeur,tweet,4,0.24872077616841298,0.27625120794151053,0.576,Volkswagen,consumer_discretionary,Niemcy
+vow3deeur,wejście w życie,9,-0.2690503747479361,-0.2988310512946711,0.408,Volkswagen,consumer_discretionary,Niemcy
+vususd,ogłoszenie,14,0.36623007463944957,0.29674118687936396,0.236,Visa,financials,USA
+vususd,tweet,4,0.39889672484276095,0.3232096317831497,0.465,Visa,financials,USA
+vususd,wejście w życie,9,0.22122054734955415,0.1792459230641733,0.63,Visa,financials,USA
+vzususd,ogłoszenie,14,0.09145519865625053,0.10009043377847689,0.765,Verizon,communication,USA
+vzususd,tweet,4,0.35173727017340284,0.3849484388529843,0.482,Verizon,communication,USA
+vzususd,wejście w życie,9,-0.5356241596515677,-0.5861979993424191,0.099,Verizon,communication,USA
+wfcususd,ogłoszenie,14,-0.020705280142723135,-0.022208274520013102,0.924,Wells Fargo &,financials,USA
+wfcususd,tweet,4,-0.7074542394448369,-0.7588082774847055,0.185,Wells Fargo &,financials,USA
+wfcususd,wejście w życie,9,-0.2218262037164506,-0.23792854739995675,0.577,Wells Fargo &,financials,USA
+wmtususd,ogłoszenie,14,0.2507592123173118,0.2783980017550664,0.335,Wal-Mart Stores,consumer_staples,USA
+wmtususd,tweet,4,0.16172079208531004,0.179545728121944,0.693,Wal-Mart Stores,consumer_staples,USA
+wmtususd,wejście w życie,9,-0.20993174541657306,-0.23307051369650675,0.46,Wal-Mart Stores,consumer_staples,USA
+xomususd,ogłoszenie,14,-0.0767396141716409,-0.0745528538865818,0.995,Exxon Mobil,energy,USA
+xomususd,tweet,4,-0.07068028134507232,-0.06866618687964392,0.996,Exxon Mobil,energy,USA
+xomususd,wejście w życie,9,0.08453656900301171,0.08212762788796424,0.608,Exxon Mobil,energy,USA
+xususd,ogłoszenie,14,-0.14822846716584898,-0.4418291178900648,0.832,Us Steel,materials,USA
+xususd,tweet,4,0.5554000595987606,1.6554979154850686,0.148,Us Steel,materials,USA
+xususd,wejście w życie,9,-0.11292042541567976,-0.33658535979703763,0.903,Us Steel,materials,USA
